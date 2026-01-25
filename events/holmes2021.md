@@ -1,8 +1,8 @@
 ---
 layout: default
-parent: "Past Live Events"
+parent: Past Live Events
 permalink: /events/holmes2021
-title: "Sherlock Holmes: The Adventure of the Bruce-Partington Plans"
+title: Sherlock Holmes: The Adventure of the Bruce-Partington Plans
 ---
 ![](/sites/default/files/HolmesIcon.png)The Post-Meridian Radio Players
 are proud to present [The Summer of Mystery](/events/summerofmystery)\!

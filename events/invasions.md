@@ -1,8 +1,8 @@
 ---
 layout: default
-parent: "2025 Season"
+parent: 2025 Season
 permalink: /events/invasions
-title: "War of the Worlds and Other Invasions"
+title: War of the Worlds and Other Invasions
 ---
 <span class="headphrase">[Auditions:](/events/invasions/auditions)</span>  
 Monday, August 18th, and Tuesday, August 19th, 2025  

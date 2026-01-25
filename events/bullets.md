@@ -1,8 +1,8 @@
 ---
 layout: default
-parent: "2025 Season"
+parent: 2025 Season
 permalink: /events/bullets
-title: "Bullets Over Boston"
+title: Bullets Over Boston
 ---
 
 <!-- <img src='/sites/default/files/wbtc-banner-600x150.png' width='600' height='150' /> -->  

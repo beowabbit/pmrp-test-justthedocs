@@ -2,8 +2,6 @@
 permalink: /events/invasions
 title: "War of the Worlds and Other Invasions"
 ---
-<div data-align="center">
-
 <span class="headphrase">[Auditions:](/events/invasions/auditions)</span>  
 Monday, August 18th, and Tuesday, August 19th, 2025  
 <!-- <span class='headphrase'><a href='/tickets'>Tickets:</a></span><br/>Tickets are available from <a href='/tickets'>our Tickets page</a>. -->  
@@ -24,13 +22,7 @@ weekend’s performances)
 *(The second weekend’s details are still being worked out.)*  
 <!-- <span class='headphrase'>Cast and crew bios:</span><br/><a href='/events/invasions/bios'>Cast and crew biographies (and some other links)</a> -->
 
-</div>
-
 -----
-
-<!-- <div align='center'><img src="/sites/default/files/notld_header.jpg" alt="Night of the Living Dead" width="480" height="177"></div> -->
-
-<div data-align="left">
 
 For Halloween 2025, the Post Meridian Radio Players are proud to present
 <span class="headphrase">“The War of the Worlds and Other
@@ -58,12 +50,9 @@ These audio plays will be presented on stage in the style of old-time
 radio with actors in front of microphones and sound effects performed
 live by our talented Foley artists\!
 
-</div>
 
 -----
 
-</div>
 
 <!--<h2>Cast and Crew</h2><div align='center'><hr /><h3>The Man Who Could Work Miracles</h3><i>Directed by Jaimie Carlson</i><br/><i>Adapted by Ron N. Butler from the short story by H. G. Wells</i><hr width='50%' /><h3>The Sea Lady</h3><i>Directed by Jay Sekora</i><br/><i>Adapted by Joanie Brittingham from the short story by H. G. Wells</i><hr width='50%' /><h3>The War of the Worlds</h3><i>Directed by Mare Freed</i><br/><i>Adapted by David McDowell Blue from the novel by H. G. Wells</i><hr width='50%' /><!-- <h3>Foley Artists</h3>TBA<hr width='50%' /><h3>Understudies</h3>TBA<hr width='50%' /><h3>Crew<h3><table><tr><td>Producer</td><td>Mare Freed</td></tr><tr><td>Stage Manager</td><td>Jaclyn Wilson???</td></tr><tr><td>Rehearsal Assistant</td><td>???</td></tr><tr><td>Foley Coordinator</td><td>???</td></tr><tr><td>Sound Design</td><td>???</td></tr><tr><td>Board Op</td><td>???</td></tr><tr><td>Sound Engineer</td><td>Jay Sekora???</td></tr><tr><td>House Manager</td><td>???</td></tr><tr><td>Graphic Designer</td><td>???</td></tr><tr><td>PMRP Costume Manager</td><td>Kristen Heider</td></tr>]  -->
 
-</div>

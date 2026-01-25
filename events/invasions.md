@@ -7,7 +7,6 @@ title: "War of the Worlds and Other Invasions"
 Monday, August 18th, and Tuesday, August 19th, 2025  
 <!-- <span class='headphrase'><a href='/tickets'>Tickets:</a></span><br/>Tickets are available from <a href='/tickets'>our Tickets page</a>. -->  
 <span class="headphrase">Performances:</span>  
-<div align='center'>
 Friday, October 24, 2025, at 8:00pm at [in Davis
 Square](/venues/204elm)  
 Saturday, October 25, 2025, at 2:00pm (matinée) at [in Davis
@@ -17,7 +16,6 @@ Square](/venues/204elm)
 Thursday, October 30, 2025 (time and location TBA)  
 Friday, October 31, 2025 (time and location TBA)  
 Saturday, November 1, 2025 (time and location TBA)  
-</div>
 <span class="headphrase">Locations:</span>  
 [Guild Church (formerly Boston Brunch Church), 204 Elm Street,
 Somerville](/venues/204elm) (for auditions, rehearsals, and the first

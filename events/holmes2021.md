@@ -17,8 +17,6 @@ balance\!
 
 -----
 
-<div data-align="center">
-
 ## Performances
 
 Thursday, July 29, 2021 at 8pm  
@@ -55,4 +53,3 @@ donation](http://donate.pmrp.org/)\!
 
 <!--<br/>h2 Streaming /h2<br/>The performance will stream LINKLINKLINKLINK or you can find us via a href="https://www.youtube.com/user/postmeridianradio" PMRP’s YouTube channel at https://www.youtube.com/user/postmeridianradio /a .<br/>-->
 
-</div>

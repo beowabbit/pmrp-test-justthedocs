@@ -3,14 +3,11 @@ layout: default
 permalink: /events/santa2021
 title: "Santa Claus Conquers the Martians (2021)"
 ---
-<div data-align="center">
 
 <big><big>***Back for a fifth year\! And LIVE IN PERSON this
 time\!***</big></big>
 
-</div>
 
-<div data-align="center">
 
 <!-- <span class='headphrase'><a href='/events/santa/auditions'>Auditions</a>:</span> Saturday,  XXXXXXXXXX, and Sunday, XXXXX.<br/>-->  
 <span class="headphrase">Performances:</span> Friday, December 3, at
@@ -21,7 +18,6 @@ Somerville](http://www.unitygreaterboston.org/)
 
 -----
 
-<div data-align="left">
 
 **A beloved annual tradition\!** Again this December,
 <span class="lightbluebold">The Post-Meridian Radio Players</span> will
@@ -40,7 +36,6 @@ at PMRP’s <cite>Santa Claus Conquers the Martians</cite>\!
 Last year’s livestreamed YouTube performance was loads of fun, but we’re
 excited to be able to bring Santa to Mars this year live and in person\!
 
-<div data-align="center">
 
 ## Cast
 
@@ -60,7 +55,6 @@ TBA
 | Director      | Jay Sekora  |
 | Stage Manager | Meg Wickham |
 
-</div>
 
 -----
 
@@ -84,7 +78,6 @@ Somerville, MA 02144
 <span class="small">[View Unity Somerville on a larger
 map.](https://maps.google.com/maps/ms?msa=0&msid=204781412831383179818.00044595a4e1ed0913065&gl=us&ie=UTF8&t=m&source=embed&ll=42.399138,-71.120124&spn=0.005546,0.00912&z=16)</span>
 
-</div>
 
 -----
 
@@ -92,4 +85,3 @@ map.](https://maps.google.com/maps/ms?msa=0&msid=204781412831383179818.00044595a
 page for 2017](/events/santa2017) and [the page for
 2018](/events/santa2018).)*
 
-</div>

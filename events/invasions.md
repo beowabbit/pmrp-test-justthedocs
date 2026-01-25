@@ -1,5 +1,6 @@
 ---
 layout: default
+parent: "2025 Season"
 permalink: /events/invasions
 title: "War of the Worlds and Other Invasions"
 ---

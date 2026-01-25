@@ -1,4 +1,5 @@
 ---
+layout: default
 permalink: /events/santa2021
 title: "Santa Claus Conquers the Martians (2021)"
 ---

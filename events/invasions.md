@@ -1,4 +1,5 @@
 ---
+layout: default
 permalink: /events/invasions
 title: "War of the Worlds and Other Invasions"
 ---

@@ -1,6 +1,6 @@
 ---
 permalink: /events/invasions
-title = 'War of the Worlds and Other Invasions'
+title: "War of the Worlds and Other Invasions"
 ---
 <div data-align="center">
 
